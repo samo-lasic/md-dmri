@@ -42,11 +42,6 @@ requires a common positive dt. No stored t is used; lag times are derived
 as (0:n_lags-1)*dt. Preserve the original zero-lag-once, positive-lags-twice
 quadrature. No change to the signal equation is intended.
 
-ivim_exp_vaf_convert_xps explicitly converts a legacy XPS copy:
-validate its uniform zero-origin t, transpose Rq, expand dt, remove t.
-Other fields are retained and must satisfy mdm_xps_check. No automatic
-legacy-layout detection or changes to framework utilities are included.
-
 For different correlation lengths, explicitly zero-pad to a common number
 of lag columns before mdm_xps_merge. Mixed dt is rejected, not resampled.
 
